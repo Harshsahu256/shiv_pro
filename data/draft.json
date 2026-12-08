@@ -1,0 +1,17 @@
+{
+  "digits": [
+    { "digit": 0, "total": 0, "entries": [] },
+    { "digit": 1, "total": 0, "entries": [] },
+    { "digit": 2, "total": 0, "entries": [] },
+    { "digit": 3, "total": 0, "entries": [] },
+    { "digit": 4, "total": 0, "entries": [] },
+    { "digit": 5, "total": 0, "entries": [] },
+    { "digit": 6, "total": 0, "entries": [] },
+    { "digit": 7, "total": 0, "entries": [] },
+    { "digit": 8, "total": 0, "entries": [] },
+    { "digit": 9, "total": 0, "entries": [] }
+  ],
+  "selectedResultDigit": null,
+  "quickMessages": [],
+  "updatedAt": 1793105670105
+}

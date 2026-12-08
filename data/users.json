@@ -1,0 +1,29 @@
+[
+  {
+    "id": "user-1",
+    "username": "shiv",
+    "name": "Shiv",
+    "color": "indigo",
+    "avatar": "SH",
+    "salt": "b0bd393f421f51f50cf0f46ffd249d89",
+    "passwordHash": "4d3ac5e98d7d6e57a525cd82da358161a427caf2151de4d6a854538c675c26ea973e467084cef9ec76a4b156797e7281f9a501fc5bd0218d50714fbde9bdc93a"
+  },
+  {
+    "id": "user-2",
+    "username": "user2",
+    "name": "User 2",
+    "color": "emerald",
+    "avatar": "U2",
+    "salt": "637df760c60deff0f25498d3c3d0bbb1",
+    "passwordHash": "c23b53d586385ad235a4aa2cb91ac9276f94b3313b5c8fe4128debce292596ac701bfa1c3c5f8a2e40c35594f9243d570f845c2f3200ffd40fa3bd1bfa5f5a35"
+  },
+  {
+    "id": "user-3",
+    "username": "user3",
+    "name": "User 3",
+    "color": "amber",
+    "avatar": "U3",
+    "salt": "9f7f8632f5192efb48aa953cc0a90c89",
+    "passwordHash": "a67525248309027d6061492a206c4053861222f9847ca4a0a3684026bd38bfa0128f5a473c07282ce2660914b7e7467a21bc64c940ca39c74f5589b3ac32e388"
+  }
+]

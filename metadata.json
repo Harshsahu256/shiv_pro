@@ -1,0 +1,6 @@
+{
+  "name": "DigitLedger - Digit Board, Result & PnL Manager",
+  "description": "Digit-wise amount entry (0-9), live cumulative totals, highest-digit alert, instant Profit & Loss calculation, and persistent record history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

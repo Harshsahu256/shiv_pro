@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@keyframes blink-highest-pulse {
+  0%, 100% {
+    background-color: #fee2e2;
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.45), 0 4px 12px rgba(239, 68, 68, 0.2);
+  }
+  50% {
+    background-color: #fecdd3;
+    border-color: #dc2626;
+    box-shadow: 0 0 0 6px rgba(220, 38, 38, 0.65), 0 6px 18px rgba(220, 38, 38, 0.35);
+  }
+}
+
+.blink-highest-card {
+  animation: blink-highest-pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes blink-green-text {
+  0%, 100% {
+    opacity: 1;
+    color: #059669;
+    text-shadow: 0 0 6px rgba(16, 185, 129, 0.35);
+  }
+  50% {
+    opacity: 0.3;
+    color: #10b981;
+    text-shadow: none;
+  }
+}
+
+@keyframes blink-red-text {
+  0%, 100% {
+    opacity: 1;
+    color: #dc2626;
+    text-shadow: 0 0 6px rgba(239, 68, 68, 0.35);
+  }
+  50% {
+    opacity: 0.3;
+    color: #ef4444;
+    text-shadow: none;
+  }
+}
+
+.blink-hisab-green {
+  animation: blink-green-text 1.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.blink-hisab-red {
+  animation: blink-red-text 1.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blink-highest-card,
+  .blink-hisab-green,
+  .blink-hisab-red {
+    animation: none !important;
+  }
+}
+
+@keyframes tag-pop {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-tag-pop {
+  animation: tag-pop 0.18s ease-out forwards;
+}
+
+/* WhatsApp-style custom scrollbar & scrolling */
+.whatsapp-chat-scroll {
+  scroll-behavior: smooth;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.45) transparent;
+}
+
+.whatsapp-chat-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.whatsapp-chat-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.whatsapp-chat-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+}
+
+.whatsapp-chat-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.65);
+}
+
+/* Clean Print Mode for Client Settlement Sheet */
+#client-print-portal {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  #root {
+    display: none !important;
+  }
+  #client-print-portal {
+    display: block !important;
+    width: 100% !important;
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
